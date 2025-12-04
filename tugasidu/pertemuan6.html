@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Frame Bersarang & Menu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #7a8cff;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    main {
+      display: flex;
+      height: calc(100vh - 80px);
+    }
+    nav {
+      width: 25%;
+      background-color: #f1f1f1;
+      padding: 15px;
+      box-sizing: border-box;
+      border-right: 1px solid #ccc;
+    }
+    nav h3 {
+      margin-top: 0;
+    }
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 8px 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: blue;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    iframe {
+      width: 75%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Bagian Atas -->
+  <header>INI HALAMAN BAGIAN ATAS</header>
+
+  <!-- Bagian Bawah (Kiri & Kanan) -->
+  <main>
+    <nav>
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="#pendahuluan" onclick="tampilkan('pendahuluan')">Pendahuluan</a></li>
+        <li><a href="#pembahasan" onclick="tampilkan('pembahasan')">Pembahasan</a></li>
+        <li><a href="#kesimpulan" onclick="tampilkan('kesimpulan')">Kesimpulan</a></li>
+      </ul>
+      <hr>
+      <a href="#" onclick="tampilkan('beranda')">Kembali ke Halaman Awal</a>
+    </nav>
+
+    <iframe id="frameIsi" srcdoc="
+      <h2 style='text-align:center;'>Selamat Datang</h2>
+      <p style='text-align:center;'>Silakan pilih menu di sebelah kiri untuk melihat konten.</p>
+    "></iframe>
+  </main>
+
+  <script>
+    function tampilkan(halaman) {
+      const frame = document.getElementById('frameIsi');
+      let isi = '';
+
+      if (halaman === 'pendahuluan') {
+        isi = `
+          <h2>Pendahuluan</h2>
+          <p>halo saya jascha</p>
+        `;
+      } else if (halaman === 'pembahasan') {
+        isi = `
+          <h2>Pembahasan</h2>
+          <p>Saya diberikan tuags membuat iframe menggunakan html</p>
+        `;
+      } else if (halaman === 'kesimpulan') {
+        isi = `
+          <h2>Kesimpulan</h2>
+          <p>Jadi ini adalah bentuk iframe</p>
+        `;
+      } else {
+        isi = `
+          <h2 style='text-align:center;'>Selamat Datang</h2>
+          <p style='text-align:center;'>Silakan pilih menu di sebelah kiri untuk melihat konten.</p>
+        `;
+      }
+
+      frame.srcdoc = isi;
+    }
+  </script>
+
+</body>
+</html>

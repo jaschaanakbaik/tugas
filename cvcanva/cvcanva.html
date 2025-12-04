@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Pedro Fernandes</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        /* LEFT SIDE */
+        .left {
+            width: 32%;
+            background: #1e1f26;
+            color: white;
+            padding: 30px 25px;
+        }
+
+        .photo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto;
+            margin-bottom: 20px;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .section-title {
+            margin-top: 30px;
+            background: #c7a449;
+            display: inline-block;
+            padding: 5px 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .info-list {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        .info-list b {
+            display: block;
+            margin-top: 12px;
+            color: #e8e8e8;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-top: 12px;
+        }
+
+        .buttons {
+            margin-top: 25px;
+        }
+
+        .btn-custom {
+            display: block;
+            width: 100%;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 10px;
+            background: #c7a449;
+            color: #1e1f26;
+            font-weight: bold;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        /* RIGHT SIDE */
+        .right {
+            width: 68%;
+            padding: 40px 40px;
+            background: white;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            color: #444;
+            font-size: 17px;
+            margin-top: -5px;
+        }
+
+        .section {
+            margin-top: 35px;
+        }
+
+        .section h3 {
+            border-bottom: 2px solid black;
+            padding-bottom: 4px;
+            font-size: 17px;
+            letter-spacing: 1px;
+        }
+
+        .edu-item, .work-item {
+            margin-top: 10px;
+        }
+
+        ul {
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left">
+        <div class="photo">
+            <img src="me.jpg" alt="Banner" style="width: 100%; border-radius: 10px;">
+
+        </div>
+
+        <div class="section-title">DATA DIRI</div>
+        <div class="info-list">
+            <b>Tempat / Tanggal Lahir</b>
+            Jakarta, 06 November 2006
+
+            <b>Jenis Kelamin</b>
+            Laki-Laki
+
+            <b>Status</b>
+            Belum menikah
+
+            <b>Kewarganegaraan</b>
+            Indonesia
+        </div>
+
+        <div class="section-title">KONTAK</div>
+        <div class="info-list">
+            <b>📞 +628-1311-0795-67</b>
+            <b>📧 jascha@raharja.info</b>
+            <b>📍 Perum Pesona, Cisoka City</b>
+        </div>
+
+        <div class="section-title">SOSIAL MEDIA</div>
+        <div class="info-list">
+            @jascharst
+        </div>
+
+        <!-- EXTRA 2 BUTTONS -->
+        <div class="buttons">
+<a href="../portoblue/porto.html" class="btn-custom">Portofolio</a>
+<a href="../tugasidu/tugasidu.html" class="btn-custom">Tugas HTML</a>
+
+        </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right">
+        <div class="name">Jascha Islami Rustam</div>
+        <div class="subtitle">Mahasiswa Baru</div>
+
+        <div class="section">
+            <h3>TENTANG SAYA</h3>
+            <p>Saya adalah Mahasiswa SISTEM KOMPUTER yang berfokus pada WEB & IOT, dikarenakan saya memiliki ketertarikan pada bidang tersebut,
+                 mungkin saya akan mempelajari lebih dalam </p>
+        </div>
+
+        <div class="section">
+            <h3>PENDIDIKAN</h3>
+            <div class="edu-item">SI Sistem Komputer Universitas Raharja (2024 - Sekarang)</div>
+            <div class="edu-item">SMK Negeri 9 Kab Tangerang (2021–2024)</div>
+            <div class="edu-item">SMP Negeri 1 Cisoka (2018–2021)</div>
+            <div class="edu-item">SD Negeri 1 Jeungjing (2012–2018)</div>
+        </div>
+        <div class="section">
+            <h3>PENGALAMAN Magang</h3>
+            <div class="work-item">
+                <b>PT Trimegah Persada</b>
+                <ul>
+                    <li>Menganalisis data dan memantau kinerja di lapangan</li>
+                    <li>Monitoring Sebagai NOC</li>
+                    <li>Memprogram Mikrotik, Merancang Kabel dengan splicer</li>
+                </ul>
+            </div>
+
+        <div class="section">
+            <h3>KEMAMPUAN</h3>
+            <ul>
+                <li>Aktif berbahasa Indonesia dan Inggris</li>
+                <li>Mampu menggunakan microcontroller</li>
+                <li>Mampu Membuat Website</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

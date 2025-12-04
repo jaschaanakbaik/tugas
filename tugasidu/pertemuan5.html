@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Pembelian Barang</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin: auto;
+        }
+        th {
+            background-color: #ff5c5c;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+        td {
+            border-bottom: 1px solid #ddd;
+            padding: 8px;
+        }
+        tr:last-child td {
+            border-bottom: 2px solid #ff5c5c;
+        }
+        tfoot td {
+            font-weight: bold;
+        }
+        tfoot td:last-child {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>PEMBELI</th>
+                <th>BARANG</th>
+                <th>TANGGAL</th>
+                <th>HARGA</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Anton</td>
+                <td>Televisi</td>
+                <td>07 Juni 2016</td>
+                <td>2.500.000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bryan</td>
+                <td>Mesin Cuci</td>
+                <td>10 Juli 2016</td>
+                <td>1.500.000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Cherly</td>
+                <td>Dispenser</td>
+                <td>11 Agustus 2016</td>
+                <td>950.000</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Dean</td>
+                <td>Kulkas</td>
+                <td>15 September 2016</td>
+                <td>1.750.000</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Esryl</td>
+                <td>Wall Fan</td>
+                <td>11 Oktober 2016</td>
+                <td>450.000</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" style="text-align:right;">Total</td>
+                <td>7.150.000</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

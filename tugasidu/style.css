@@ -1,0 +1,137 @@
+/* Aurora Gradient Theme — Compatible Version */
+
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at 20% 30%, #2e1b5a, #070b14 60%);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Soft animated aurora layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(700px at 20% 40%, rgba(144, 86, 255, 0.22), transparent 50%),
+    radial-gradient(800px at 80% 70%, rgba(44, 171, 217, 0.22), transparent 50%);
+  filter: blur(60px);
+  animation: auroraMove 14s ease-in-out infinite alternate;
+}
+
+@keyframes auroraMove {
+  from { transform: translateX(-60px); }
+  to   { transform: translateX(60px); }
+}
+
+/* Page wide layout */
+.page {
+  max-width: 1200px;
+  margin: 38px auto;
+  padding: 26px;
+}
+
+.page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.back-link {
+  align-self: flex-start;
+  text-decoration: none;
+  color: #d5e1ff;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+}
+
+.page-title {
+  margin: 4px 0;
+  font-size: 29px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #9fb3ff;
+}
+
+/* Grid of folders */
+.folder-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+  margin-top: 18px;
+}
+
+/* Folder cards */
+.folder {
+  height: 150px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+
+  background: linear-gradient(130deg, rgba(119, 96, 255, 0.25), rgba(54, 203, 255, 0.25));
+  border: 1px solid rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+
+  transition: 0.35s cubic-bezier(.2,.9,.2,1);
+  transform-style: preserve-3d;
+  position: relative;
+  cursor: pointer;
+}
+
+/* Glow around card */
+.folder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, rgba(132, 56, 255, 0.35), rgba(0, 209, 255, 0.35));
+  opacity: 0.12;
+  filter: blur(28px);
+  transition: 0.4s;
+}
+
+/* Text floating */
+.folder span {
+  transform: translateZ(25px);
+}
+
+/* Hover effect */
+.folder:hover {
+  transform: perspective(800px) rotateX(8deg) rotateY(-8deg) scale(1.05);
+  box-shadow: 0 22px 60px rgba(0,0,0,0.45);
+}
+
+.folder:hover::before {
+  opacity: 0.25;
+  filter: blur(36px);
+}
+
+/* Footer */
+.page-footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #9fb3ff;
+  font-size: 13px;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+  .folder {
+    height: 120px;
+    font-size: 16px;
+  }
+}
